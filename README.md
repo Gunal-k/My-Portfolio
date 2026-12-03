@@ -1,64 +1,32 @@
-# 🌐 Personal Portfolio Website
+# Personal Portfolio — Gunal K
 
-This repository contains the source code for my **personal portfolio website**, built to showcase my **skills, projects, and professional profile** in a clean, modern, and responsive design. It serves as a central hub for recruiters and collaborators to explore my work and background.
+A clean, modern, and responsive personal portfolio website for **Gunal K** (Backend-Focused Software Engineer), built with semantic HTML5, modern CSS3, and vanilla JavaScript.
 
----
+## Sections
 
-## ✨ Key Features
+- **Hero & Quick Facts:** Backend-focused positioning, Typed.js highlights, resume link, social profiles, and education/experience snapshot.
+- **About Me:** Computer Applications graduate (BCA 2025, Bangalore University) focused on backend systems, APIs, AI, IoT, and digital product building.
+- **Featured Projects:** Filterable showcase featuring:
+  - Bangalore University Web Portal (PHP, MySQL, JavaScript, HTML5, CSS3)
+  - AI Gym Trainer – Computer Vision Application (React Native, Python, FastAPI, Firebase, OpenCV, MediaPipe)
+  - Esports Tournament Platform (PHP, JavaScript, HTML5, CSS3)
+  - Smart Bike Anti-Theft System (ESP32, C++, Arduino IDE, SIM900A, NEO-6M GPS, Electronics)
+- **Experience & Entrepreneurship:** Full Stack Developer Intern at Flysky IT Solutions Pvt. Ltd. (-40% manual processing time), Operations Associate at Metai Technologies, and TripInn Holidays brand/digital marketing & product initiatives.
+- **Technical Skills:** Core strengths, Programming Languages, Backend & APIs, Frontend, Databases, AI & Computer Vision, IoT & Embedded, and Tools & Platforms.
+- **Focus, Career Goals & GitHub Activity:** Learning priorities, long-term engineering goals, and GitHub streak card.
 
-- Professional hero section with clear role positioning  
-- About Me section highlighting hands-on experience  
-- Project showcase with real-world applications  
-- Skills overview covering frontend, backend, and data tools  
-- Social and contact links (LinkedIn, GitHub, LeetCode, HackerRank)  
-- Fully responsive design for all screen sizes  
-- Smooth UI interactions and modern layout  
+## Local Preview
 
----
+Open [index.html](index.html) directly in a browser or serve the directory locally:
 
-## 🛠️ Tech Stack
+```bash
+python -m http.server 8000
+```
 
-- **Frontend:** HTML, CSS, JavaScript  
-- **Libraries:** Font Awesome, Typed.js  
-- **Version Control:** Git & GitHub  
-- **Deployment:** Netlify  
+## Contact
 
----
-
-## 📂 Website Sections
-
-- Home  
-- About  
-- Skills  
-- Projects  
-- Contact & Social Links  
-
----
-
-## 🚀 Live Demo
-
-- **Portfolio Website:** https://gunalkportfolio.netlify.app/  
-- **GitHub Profile:** https://github.com/Gunal-k  
-
----
-
-## 📌 Purpose
-
-This portfolio is designed to:
-- Present my **real-world project experience**
-- Highlight my **full-stack and backend development skills**
-- Act as a **professional online presence** for job applications
-
----
-
-## 📬 Contact
-
-- **Email:** gunalk.work@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/gunal-k  
-- **Location:** Bangalore, India  
-
----
-
-## 📄 License
-
-This project is open-source and intended for learning, reference, and personal use.
+- **Email:** gunalk.work@gmail.com
+- **GitHub:** https://github.com/Gunal-k
+- **LinkedIn:** https://www.linkedin.com/in/Gunal-K
+- **Live Portfolio:** https://gunalkportfolio.netlify.app/
+- **Location:** Bangalore, India
