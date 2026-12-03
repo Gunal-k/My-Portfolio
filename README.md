@@ -1,4 +1,4 @@
-# Personal Portfolio — Gunal K
+# Personal Portfolio - Gunal K
 
 A clean, modern, and responsive personal portfolio website for **Gunal K** (Backend-Focused Software Engineer), built with semantic HTML5, modern CSS3, and vanilla JavaScript.
 
@@ -8,7 +8,7 @@ A clean, modern, and responsive personal portfolio website for **Gunal K** (Back
 - **About Me:** Computer Applications graduate (BCA 2025, Bangalore University) focused on backend systems, APIs, AI, IoT, and digital product building.
 - **Featured Projects:** Filterable showcase featuring:
   - Bangalore University Web Portal (PHP, MySQL, JavaScript, HTML5, CSS3)
-  - AI Gym Trainer – Computer Vision Application (React Native, Python, FastAPI, Firebase, OpenCV, MediaPipe)
+  - AI Gym Trainer - Computer Vision Application (React Native, Python, FastAPI, Firebase, OpenCV, MediaPipe)
   - Esports Tournament Platform (PHP, JavaScript, HTML5, CSS3)
   - Smart Bike Anti-Theft System (ESP32, C++, Arduino IDE, SIM900A, NEO-6M GPS, Electronics)
 - **Experience & Entrepreneurship:** Full Stack Developer Intern at Flysky IT Solutions Pvt. Ltd. (-40% manual processing time), Operations Associate at Metai Technologies, and TripInn Holidays brand/digital marketing & product initiatives.
