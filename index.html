@@ -28,11 +28,11 @@
 		<link rel="stylesheet" href="style.css" />
 		<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12" defer></script>
 	</head>
-	<script async src="https://www.googletagmanager.com/gtm.js?id=G-T18BF602S1"></script>
+	<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-556XMV39"></script>
 	<script>
-	window.dataLayer = window.dataLayer || [];
-	function gtag(){dataLayer.push(arguments);}
-	gtag('js', new Date());
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
 	</script>
 	<body>
 		<!-- Navigation -->
@@ -197,7 +197,7 @@
 							<li>
 								<span class="fact-label">Venture</span>
 								<span class="fact-value">
-									<a href="https://www.tripinnholidays.com/" target="_blank" rel="noopener noreferrer" class="fact-link">TripInn Holidays</a> - Digital Travel Brand
+									<a href="https://tripinnholidays.com/" target="_blank" rel="noopener noreferrer" class="fact-link">TripInn Holidays</a> - Digital Travel Brand
 								</span>
 							</li>
 							<li>
@@ -271,7 +271,7 @@
 
 					<div class="filter-bar" role="tablist" aria-label="Filter projects by category">
 						<button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-							All (5)
+							All (7)
 						</button>
 						<button class="filter-btn" data-filter="web" role="tab" aria-selected="false">
 							Web &amp; Backend
@@ -355,6 +355,7 @@
 						</ul>
 						<div class="project-tech">
 							<span>PHP</span>
+							<span>MySQL</span>
 							<span>JavaScript</span>
 							<span>HTML5</span>
 							<span>CSS3</span>
@@ -391,7 +392,7 @@
 					<article class="card project-card" data-category="web">
 						<div class="project-top">
 							<span class="project-category">Full-Stack | Travel Tech | Automation</span>
-							<span class="status-badge status-completed">Completed</span>
+							<span class="status-badge status-ongoing">Live</span>
 						</div>
 						<h3>TripInn Holidays - Ticket Generation System</h3>
 						<p class="project-summary">
@@ -407,13 +408,59 @@
 						</ul>
 						<div class="project-links">
 							<a
-								href="https://www.tripinnholidays.com/"
+								href="https://tripinnholidays.in/"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="inline-link-pill"
+							>
+								<i class="fas fa-ticket-alt" aria-hidden="true"></i>
+								<span>tripinnholidays.in</span>
+							</a>
+							<a
+								href="https://tripinnholidays.com/"
 								target="_blank"
 								rel="noopener noreferrer"
 								class="inline-link-pill"
 							>
 								<i class="fas fa-globe" aria-hidden="true"></i>
-								<span>Website</span>
+								<span>tripinnholidays.com</span>
+							</a>
+						</div>
+						<div class="project-tech">
+							<span>Independent Business Software</span>
+							<span>Full-Stack Web</span>
+							<span>Digital Ticketing</span>
+							<span>Workflow Automation</span>
+						</div>
+					</article>
+
+					<!-- Project 6 -->
+					<article class="card project-card" data-category="web">
+						<div class="project-top">
+							<span class="project-category">Travel Platform | Production Web</span>
+							<span class="status-badge status-ongoing">Live</span>
+						</div>
+						<h3>Tripinn Holidays - Travel Platform</h3>
+						<p class="project-summary">
+							Modern, lightweight travel platform for discovering curated fixed
+							group tours and weekend trips, giving travelers clear trip details
+							and a direct WhatsApp booking enquiry flow.
+						</p>
+						<ul class="project-points">
+							<li>Showcases tour packages with trip dates, duration, pricing, stays, and transport inclusions.</li>
+							<li>Built a fast, responsive, SEO-friendly frontend with a direct WhatsApp "Book Now" flow.</li>
+							<li>Deployed with GitHub and Cloudflare using a maintainable production structure.</li>
+							<!-- <li>Designed to scale into Next.js, React, Supabase, PostgreSQL, payments, and an admin dashboard.</li> -->
+						</ul>
+						<div class="project-links">
+							<a
+								href="https://tripinnholidays.com/"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="inline-link-pill"
+							>
+								<i class="fas fa-globe" aria-hidden="true"></i>
+								<span>tripinnholidays.com</span>
 							</a>
 							<a
 								href="https://www.instagram.com/tripinn_holidays/"
@@ -422,14 +469,46 @@
 								class="inline-link-pill"
 							>
 								<i class="fab fa-instagram" aria-hidden="true"></i>
-								<span>Instagram</span>
+								<span>@tripinn_holidays</span>
 							</a>
 						</div>
 						<div class="project-tech">
-							<span>Independent Business Software</span>
-							<span>Full-Stack Web</span>
-							<span>Digital Ticketing</span>
-							<span>Workflow Automation</span>
+							<span>HTML5</span>
+							<span>CSS3</span>
+							<span>JavaScript</span>
+							<!-- <span>Cloudflare</span>
+							<span>Next.js (Roadmap)</span>
+							<span>Supabase (Roadmap)</span> -->
+						</div>
+					</article>
+
+					<!-- Project 7 -->
+					<article class="card project-card" data-category="web">
+						<div class="project-top">
+							<span class="project-category">Full-Stack | CRM | Meta APIs</span>
+							<span class="status-badge status-progress">Ongoing</span>
+						</div>
+						<h3>Tripinn Holidays - WhatsApp &amp; Telecalling CRM</h3>
+						<p class="project-summary">
+							Production-ready web CRM engineered for Tripinn Holidays using
+							Next.js 16, Supabase PostgreSQL, official Meta WhatsApp Business Cloud
+							API, and Meta Conversions API (CAPI) for Click-to-WhatsApp lead tracking.
+						</p>
+						<ul class="project-points">
+							<li>Built webhook ingestion with HMAC-SHA256 verification (timingSafeEqual), delivery status tracking, and event deduplication.</li>
+							<li>Designed Supabase PostgreSQL migrations with Row Level Security (RLS), audit logs, and CAPI ctwa_clid conversion attribution.</li>
+							<li>Built a Telecaller Portal with one-click call outcome logging, click-to-dial links, and formatted .xlsx calling sheet exports.</li>
+							<li>Verified across 40 automated integration tests covering phone normalization, schema validation, and idempotency.</li>
+						</ul>
+						<div class="project-tech">
+							<span>Next.js 16</span>
+							<span>React 19</span>
+							<span>TypeScript</span>
+							<span>Tailwind CSS</span>
+							<span>Supabase</span>
+							<span>PostgreSQL</span>
+							<span>WhatsApp Cloud API</span>
+							<span>Meta CAPI</span>
 						</div>
 					</article>
 				</div>
@@ -450,7 +529,7 @@
 								<div>
 									<span class="exp-type">Current Role</span>
 									<h3>Operations Associate</h3>
-									<p class="exp-org">Metai Technologies</p>
+									<p class="exp-org">META-i Technologies Pvt Ltd</p>
 								</div>
 								<span class="status-badge status-ongoing">Current</span>
 							</div>
@@ -497,13 +576,22 @@
 							</div>
 							<div class="exp-header-actions">
 								<a
-									href="https://www.tripinnholidays.com/"
+									href="https://tripinnholidays.com/"
 									target="_blank"
 									rel="noopener noreferrer"
 									class="inline-link-pill"
 								>
 									<i class="fas fa-globe" aria-hidden="true"></i>
 									<span>tripinnholidays.com</span>
+								</a>
+								<a
+									href="https://tripinnholidays.in/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="inline-link-pill"
+								>
+									<i class="fas fa-ticket-alt" aria-hidden="true"></i>
+									<span>tripinnholidays.in</span>
 								</a>
 								<a
 									href="https://www.instagram.com/tripinn_holidays/"
@@ -543,9 +631,9 @@
 							<div class="pillar">
 								<h4><i class="fas fa-code" aria-hidden="true"></i> Tech &amp; Product</h4>
 								<ul>
-									<li>Planned the travel website using Next.js, React, and Supabase.</li>
-									<li>Built WhatsApp communication workflows and explored WhatsApp Cloud API.</li>
-									<li>Working on custom CRM concepts connecting ads to bookings.</li>
+									<li>Launched the travel website (tripinnholidays.com) with HTML5, CSS3, JS &amp; Cloudflare.</li>
+									<li>Built the digital ticket generation system (tripinnholidays.in) &amp; WhatsApp enquiry flow.</li>
+									<li>Scaling toward Next.js, React, Supabase, PostgreSQL, and WhatsApp Cloud API.</li>
 								</ul>
 							</div>
 						</div>
@@ -604,6 +692,7 @@
 							<span class="tech-pill"><i class="devicon-python-plain" aria-hidden="true"></i>Python</span>
 							<span class="tech-pill"><i class="devicon-java-plain" aria-hidden="true"></i>Java</span>
 							<span class="tech-pill"><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</span>
+							<span class="tech-pill"><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</span>
 							<span class="tech-pill"><i class="devicon-php-plain" aria-hidden="true"></i>PHP</span>
 							<span class="tech-pill"><i class="devicon-csharp-plain" aria-hidden="true"></i>C#</span>
 						</div>
