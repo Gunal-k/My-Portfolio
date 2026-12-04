@@ -11,7 +11,8 @@ A clean, modern, and responsive personal portfolio website for **Gunal K** (Back
   - AI Gym Trainer - Computer Vision Application (React Native, Python, FastAPI, Firebase, OpenCV, MediaPipe)
   - Esports Tournament Platform (PHP, JavaScript, HTML5, CSS3)
   - Smart Bike Anti-Theft System (ESP32, C++, Arduino IDE, SIM900A, NEO-6M GPS, Electronics)
-- **Experience & Entrepreneurship:** Full Stack Developer Intern at Flysky IT Solutions Pvt. Ltd. (-40% manual processing time), Operations Associate at Metai Technologies, and TripInn Holidays brand/digital marketing & product initiatives.
+  - TripInn Holidays - Ticket Generation System (Full-Stack Web, Travel Technology, Workflow Automation)
+- **Experience & Entrepreneurship:** Full Stack Developer Intern at Flysky IT Solutions Pvt. Ltd. (-40% manual processing time), Operations Associate at Metai Technologies, and TripInn Holidays brand/digital marketing & product initiatives ([tripinnholidays.com](https://www.tripinnholidays.com/), [Instagram](https://www.instagram.com/tripinn_holidays/)).
 - **Technical Skills:** Core strengths, Programming Languages, Backend & APIs, Frontend, Databases, AI & Computer Vision, IoT & Embedded, and Tools & Platforms.
 - **Focus, Career Goals & GitHub Activity:** Learning priorities, long-term engineering goals, and GitHub streak card.
 
