@@ -1408,14 +1408,6 @@ ul {
 		grid-template-columns: 1fr;
 	}
 
-	.footer-shell {
-		background: var(--bg-surface);
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--radius-lg);
-		padding: 24px 20px;
-		box-shadow: var(--inner-rim);
-	}
-
 	.footer-socials {
 		display: flex;
 	}
@@ -1423,8 +1415,9 @@ ul {
 	.footer-col h4 {
 		font-size: 0.78rem;
 		text-transform: uppercase;
+		font-weight: 900;
 		letter-spacing: 0.08em;
-		color: var(--text-muted);
+		color: var(--text-primary);
 	}
 
 	.contact-badge {
@@ -1580,11 +1573,6 @@ ul {
 
 	.cta-actions .btn {
 		flex: 1 1 100%;
-	}
-
-	.footer-shell {
-		padding: 20px 16px;
-		border-radius: 20px;
 	}
 
 	.footer-bottom {

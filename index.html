@@ -1074,8 +1074,8 @@
 				});
 
 				const scrollBtn = document.getElementById("scrollToTop");
-				const sections = document.querySelectorAll("main section[id]");
-				const navLinks = document.querySelectorAll(".nav-links a");
+				const sections = document.querySelectorAll("main section[id], footer[id]");
+				const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
 
 				const onScroll = () => {
 					if (scrollBtn) {
@@ -1083,12 +1083,20 @@
 					}
 
 					let currentId = "";
-					sections.forEach((section) => {
-						const top = section.offsetTop - 130;
-						if (window.scrollY >= top) {
-							currentId = section.getAttribute("id") || "";
-						}
-					});
+					const atPageBottom =
+						window.innerHeight + Math.ceil(window.scrollY) >=
+						document.documentElement.scrollHeight - 8;
+
+					if (atPageBottom) {
+						currentId = "contact";
+					} else {
+						sections.forEach((section) => {
+							const top = section.offsetTop - 130;
+							if (window.scrollY >= top) {
+								currentId = section.getAttribute("id") || "";
+							}
+						});
+					}
 
 					navLinks.forEach((link) => {
 						const href = link.getAttribute("href");
