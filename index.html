@@ -60,6 +60,14 @@
 					<li><a href="#skills">Skills</a></li>
 					<li><a href="#growth">Goals</a></li>
 					<li><a href="#contact">Contact</a></li>
+					<li class="nav-mobile-actions">
+						<a href="Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+							Resume
+						</a>
+						<a href="mailto:gunalk.work@gmail.com" class="btn btn-primary btn-sm">
+							Hire Me
+						</a>
+					</li>
 				</ul>
 
 				<div class="nav-actions">
@@ -1003,7 +1011,18 @@
 				const navToggle = document.getElementById("navToggle");
 				const navMenu = document.getElementById("navMenu");
 				if (navToggle && navMenu) {
-					navToggle.addEventListener("click", () => {
+					const closeNav = () => {
+						navMenu.classList.remove("open");
+						navToggle.setAttribute("aria-expanded", "false");
+						const icon = navToggle.querySelector("i");
+						if (icon) {
+							icon.classList.add("fa-bars");
+							icon.classList.remove("fa-times");
+						}
+					};
+
+					navToggle.addEventListener("click", (event) => {
+						event.stopPropagation();
 						const isOpen = navMenu.classList.toggle("open");
 						navToggle.setAttribute("aria-expanded", String(isOpen));
 						const icon = navToggle.querySelector("i");
@@ -1014,15 +1033,24 @@
 					});
 
 					navMenu.querySelectorAll("a").forEach((link) => {
-						link.addEventListener("click", () => {
-							navMenu.classList.remove("open");
-							navToggle.setAttribute("aria-expanded", "false");
-							const icon = navToggle.querySelector("i");
-							if (icon) {
-								icon.classList.add("fa-bars");
-								icon.classList.remove("fa-times");
-							}
-						});
+						link.addEventListener("click", closeNav);
+					});
+
+					document.addEventListener("click", (event) => {
+						if (
+							navMenu.classList.contains("open") &&
+							!navMenu.contains(event.target) &&
+							!navToggle.contains(event.target)
+						) {
+							closeNav();
+						}
+					});
+
+					document.addEventListener("keydown", (event) => {
+						if (event.key === "Escape" && navMenu.classList.contains("open")) {
+							closeNav();
+							navToggle.focus();
+						}
 					});
 				}
 
