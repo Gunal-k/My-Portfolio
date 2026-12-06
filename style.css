@@ -1064,7 +1064,7 @@ ul {
 .site-footer {
 	margin-top: 40px;
 	padding-top: 32px;
-	padding-bottom: 40px;
+	padding-bottom: 10px;
 	border-top: 1px solid var(--border-subtle);
 	background: #070708;
 }
@@ -1468,7 +1468,7 @@ ul {
 	}
 
 	.site-footer {
-		padding-bottom: 76px;
+		padding-bottom: 20px;
 	}
 
 	.container {
