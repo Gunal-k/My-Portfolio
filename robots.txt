@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gunalkportfolio.netlify.app/sitemap.xml
+Sitemap: https://gunalkportfolio.vercel.app/sitemap.xml
